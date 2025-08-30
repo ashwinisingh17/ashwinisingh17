@@ -1,4 +1,4 @@
-# Hi there 👋 I'm [Your Name]
+# Hi there 👋 I'm Ashwini Kumar Singh
 
 🚀 Competitive Programmer | 💻 Full Stack Developer | 🎯 Open Source Enthusiast  
 
